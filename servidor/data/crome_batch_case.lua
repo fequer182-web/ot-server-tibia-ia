@@ -1,0 +1,1 @@
+return {name="aprendizagem_navegacao_ep2",mode="learning_navigation",seconds=55,starts={{x=32097,y=32218,z=7}},goals={},domain="1bcbdfec00feca5353a6748630c9d2e9317a0b104117c0dfbb453501a79f3a4e",memoryRoot="data/crome_learning/memory_1bcbdfec00fe"}

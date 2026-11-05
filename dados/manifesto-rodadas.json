@@ -1,0 +1,962 @@
+[
+  {
+    "arquivo": "dados/rodadas/20261029_165343/events.jsonl.gz",
+    "bytes_originais": 1253864,
+    "sha256": "a0a26ca2f47b86e0293ffa6d3d04f61ab2b3b8b2bb12c5b07e41ebf4696e5b1a"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165343/leaderboard_final.json",
+    "bytes_originais": 41182,
+    "sha256": "af3357ee9ea3df0848bde3a6a257c2ab65a7024c8e41ddecfe6629598cdf024b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165343/metadata.json",
+    "bytes_originais": 3678,
+    "sha256": "a5083c6ce9f3a031a2b722cbb345a0d6175176dafdbbc941bc594424635c661d"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165343/players_latest.csv",
+    "bytes_originais": 6042,
+    "sha256": "16c083a614d5e04bc261f4935f817510d8eb893de236e0bc57b1f95b030d178f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165652/events.jsonl.gz",
+    "bytes_originais": 1349572,
+    "sha256": "e5c5ac8c05e7f7c0dbf5e85f6a4d15ab3d4b6cf187061632e958e34193aa0f5f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165652/leaderboard_final.json",
+    "bytes_originais": 43798,
+    "sha256": "e44536eaa8aaacabe848ce008d9226fb5efad45cdcabf03ad9291ff9af6ec8da"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165652/metadata.json",
+    "bytes_originais": 3678,
+    "sha256": "a5083c6ce9f3a031a2b722cbb345a0d6175176dafdbbc941bc594424635c661d"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_165652/players_latest.csv",
+    "bytes_originais": 6254,
+    "sha256": "21fb5fc1723996a035c61551faa6b57e4f26475cad8645ed6744374d049bfbfc"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_170334/events.jsonl.gz",
+    "bytes_originais": 33195551,
+    "sha256": "ab56470fa7ef91da2d4744eabacb58a05c8d5f9828b982e0b67dc3dbb6c90583"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_170334/leaderboard_final.json",
+    "bytes_originais": 46056,
+    "sha256": "8233e2abb3e0fd4749cf076f644810195395206319555edf21110ce452434fd6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_170334/metadata.json",
+    "bytes_originais": 3679,
+    "sha256": "9d3282bd3489f5b390f9c0a29b024f0e805161d0da8bc6316523a63aca006006"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_170334/players_latest.csv",
+    "bytes_originais": 6374,
+    "sha256": "210e63d8c829271b3f15eb1560db24df5d08191fe3818c9d96cbbc1aad34fb3c"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_191133/events.jsonl.gz",
+    "bytes_originais": 4000920,
+    "sha256": "7061bb71fc28970a89f0edd6cb69de9686a34f82f61ef929dcc548768c2f5f79"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_191133/leaderboard_final.json",
+    "bytes_originais": 46835,
+    "sha256": "df357565e664d2e246e3b03b812047f4180f97411e183990b3fa3197ef907b39"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_191133/metadata.json",
+    "bytes_originais": 3679,
+    "sha256": "9d3282bd3489f5b390f9c0a29b024f0e805161d0da8bc6316523a63aca006006"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_191133/players_latest.csv",
+    "bytes_originais": 6382,
+    "sha256": "edd16275a5f787bc51b5d7e580a2fa0af6f6a2cc0eea96ec2c81ff404cf4dde0"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192418/leaderboard_final.json",
+    "bytes_originais": 46835,
+    "sha256": "df357565e664d2e246e3b03b812047f4180f97411e183990b3fa3197ef907b39"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192418/metadata.json",
+    "bytes_originais": 3794,
+    "sha256": "907e156c360cfcdabc826697916b485009df89ab943cd1644017ce9672f37c1b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192418/players_latest.csv",
+    "bytes_originais": 6382,
+    "sha256": "edd16275a5f787bc51b5d7e580a2fa0af6f6a2cc0eea96ec2c81ff404cf4dde0"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192515/events.jsonl.gz",
+    "bytes_originais": 31401710,
+    "sha256": "6b97ac823c0ed903742c7ad5fe44f323eb6c1f05ec554807c82ba93023bb8433"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192515/leaderboard_final.json",
+    "bytes_originais": 47838,
+    "sha256": "efcd4b1084fbcdaaa1c4055995bf1c7a6d8d06b9ea6ae5dd7fd29643074dc855"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192515/metadata.json",
+    "bytes_originais": 3794,
+    "sha256": "907e156c360cfcdabc826697916b485009df89ab943cd1644017ce9672f37c1b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_192515/players_latest.csv",
+    "bytes_originais": 8009,
+    "sha256": "e4f83c10e72eb55d88209f69510d7901088fc6f0404274969073f2132dd063a6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223141/leaderboard_final.json",
+    "bytes_originais": 47122,
+    "sha256": "44b7c82536a308a8c899624323d3ba6de3f8bf5e7183c74694a4d7ac4e72f994"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223141/metadata.json",
+    "bytes_originais": 3841,
+    "sha256": "cfe4fcfab18cbd83f8e725cff5e55fb29562452a79da634811cd61b71124bcd6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223141/players_latest.csv",
+    "bytes_originais": 6443,
+    "sha256": "9298941a1f32fb43f36216539d7a78d379a036d7016a8993f7745636862d37e4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223806/events.jsonl.gz",
+    "bytes_originais": 645109,
+    "sha256": "e6419c85a430000fe287b643e96f130d329d7ae1fc0651218656c73e998b946c"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223806/leaderboard_final.json",
+    "bytes_originais": 47300,
+    "sha256": "156e22076b911f4e6168f4cf57907328c1b263a707ead661bfbda428e7c74b07"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223806/metadata.json",
+    "bytes_originais": 3841,
+    "sha256": "cfe4fcfab18cbd83f8e725cff5e55fb29562452a79da634811cd61b71124bcd6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_223806/players_latest.csv",
+    "bytes_originais": 6406,
+    "sha256": "e2a45d5ce164ac4cf9deb501e2964b652279c86aa4334ed9a1523a8ba07749b4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224003/events.jsonl.gz",
+    "bytes_originais": 2259444,
+    "sha256": "ed26f4ca18f05794d31b6ac1bdac7fd650eb9f3250f9d1dd918a37558e75cd1e"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224003/leaderboard_final.json",
+    "bytes_originais": 46927,
+    "sha256": "4f038052fa868e545fa7ee24c3650736e7379bc68395db5748b6023c4445bbc3"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224003/metadata.json",
+    "bytes_originais": 3841,
+    "sha256": "cfe4fcfab18cbd83f8e725cff5e55fb29562452a79da634811cd61b71124bcd6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224003/players_latest.csv",
+    "bytes_originais": 6422,
+    "sha256": "1da638dd0f9afa78c53920e089dc76102a17c0b809441dca294baae049efc901"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224347/events.jsonl.gz",
+    "bytes_originais": 10141963,
+    "sha256": "6d7f7759b1cac380819c7fc667aab590e995e8e3f59d228923e4775a92d7176c"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224347/leaderboard_final.json",
+    "bytes_originais": 47409,
+    "sha256": "c6c1e6eb65e6efe47d10e96b7aff4430c553ace1a81d372281f5fbfda50ccbe3"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224347/metadata.json",
+    "bytes_originais": 3842,
+    "sha256": "650ef23f4b054951fbe16f35cf709414db3cc37df03acdd0c43f855f6aab9b70"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_224347/players_latest.csv",
+    "bytes_originais": 6470,
+    "sha256": "78343aae6207e8833a790a67eecf178148928e10927218f84ded5f1d32bcd2e2"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_225713/events.jsonl.gz",
+    "bytes_originais": 1569218,
+    "sha256": "37176352542cabd9804071a50058fd3bad2ab690382bf2b237177396128f5547"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_225713/leaderboard_final.json",
+    "bytes_originais": 47111,
+    "sha256": "5b9e058f9a100c0c83abe182a7a7d8ce9cd46fa6bcb7b990bd75bee68a774516"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_225713/metadata.json",
+    "bytes_originais": 3841,
+    "sha256": "8ae6dab51717fc99a8c48a1224ff43fcdfebfc99e125a45487e8895d15a35db1"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_225713/players_latest.csv",
+    "bytes_originais": 6456,
+    "sha256": "a7499b6f69f288cecbe095ca4356a0834940ef7e0c8844b349d57d2b42ffa189"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_230659/events.jsonl.gz",
+    "bytes_originais": 2398341,
+    "sha256": "269e465ce4f9971f1182b7dd72c24ce176ad6332bf3831f918b17c4faa78ca79"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_230659/leaderboard_final.json",
+    "bytes_originais": 46923,
+    "sha256": "354a5a27e5e9c7ab0397cbe2b7670f8d7092150c24779b87aee1100b3f4bb530"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_230659/metadata.json",
+    "bytes_originais": 3841,
+    "sha256": "cfe4fcfab18cbd83f8e725cff5e55fb29562452a79da634811cd61b71124bcd6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_230659/players_latest.csv",
+    "bytes_originais": 6451,
+    "sha256": "b9204deb9804a403df64d24921a92b364d42b0ffa8bdf2b42ed5240940e0b0d4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231054/events.jsonl.gz",
+    "bytes_originais": 2758774,
+    "sha256": "8e127d52c3b72ff4651240673fdaf3d5d9c48c1b5f013690c4551912207652dd"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231054/leaderboard_final.json",
+    "bytes_originais": 47415,
+    "sha256": "01f955bdcf55291e1f225606e2fb7a80074b187f0bff8e1276c58ecd95621fd6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231054/metadata.json",
+    "bytes_originais": 3842,
+    "sha256": "650ef23f4b054951fbe16f35cf709414db3cc37df03acdd0c43f855f6aab9b70"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231054/players_latest.csv",
+    "bytes_originais": 6439,
+    "sha256": "d5fd3de7cedd53f0c09c47b3bd8816f9c123384171b89dd5a048cd26d90b95a0"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231526/events.jsonl.gz",
+    "bytes_originais": 1551897,
+    "sha256": "3555d9cc949b95bed43cf9f54d69b6ae8fb23179e51661bb0e7ebd507645b76b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231526/leaderboard_final.json",
+    "bytes_originais": 47154,
+    "sha256": "b2be0a8a2711136d337a61baf8109ef32077cef5a274fbf71e08b139d0a9538f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231526/metadata.json",
+    "bytes_originais": 3841,
+    "sha256": "8ae6dab51717fc99a8c48a1224ff43fcdfebfc99e125a45487e8895d15a35db1"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_231526/players_latest.csv",
+    "bytes_originais": 6454,
+    "sha256": "19bfdeb994c243cfd046264c2900dfe0b2fe5a95e8d8a914dd451b8e39587e9b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232129/events.jsonl.gz",
+    "bytes_originais": 1479375,
+    "sha256": "36a4b7836d04443a1c76de9d6a4a519fd145742af4ce6e7cc6a665d84d274298"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232129/leaderboard_final.json",
+    "bytes_originais": 47212,
+    "sha256": "12b2542be17cadcf2c21fc0b655d9986ecbe121a3681affef30fcd97cbf20a04"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232129/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "beb668fb48de33daca3db40385f69f0f2ac593dff4987411b6519d37b407d1b5"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232129/players_latest.csv",
+    "bytes_originais": 6454,
+    "sha256": "0185ed3198e2ab58fde5aff779393295f98aef9f31df9d7f4e1bcc347d496e22"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232426/events.jsonl.gz",
+    "bytes_originais": 14724540,
+    "sha256": "ef40e8d8e487c5e31117fb1e98701c4446e70eea9503411b515db55b20fa7008"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232426/leaderboard_final.json",
+    "bytes_originais": 47475,
+    "sha256": "b2aa9a22666b435082fd0bb9688579b700de10d924fd5d6c6b961e354a6c3055"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232426/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_232426/players_latest.csv",
+    "bytes_originais": 6517,
+    "sha256": "845ed1cf07349413accd6a09a0fdc3e92efb95fe270c5b46162694b1ada543bf"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_234331/events.jsonl.gz",
+    "bytes_originais": 4051627,
+    "sha256": "268306b09aeff4ab1cdbe2025cf2d46f6d0ee2374e59fb73784ad52e93b20fea"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_234331/leaderboard_final.json",
+    "bytes_originais": 47575,
+    "sha256": "21791d80b43550cec36edb376c815f94a9b2d0b899f92f525d4828d3790e98d5"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_234331/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_234331/players_latest.csv",
+    "bytes_originais": 6483,
+    "sha256": "2f5477126dc8bd2867097dc7b31ce75dd2f9128d0db5e634378be2c87d55bc1e"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235019/events.jsonl.gz",
+    "bytes_originais": 3187746,
+    "sha256": "5807ec74e1c28ae68db5929d5ef1e9246aa57f25490264af65d3f3efd71c9609"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235019/leaderboard_final.json",
+    "bytes_originais": 33055,
+    "sha256": "d2842f281f1ee1919a48589fa7e3e79e627aba4b99b2250d741d578569a48909"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235019/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235019/players_latest.csv",
+    "bytes_originais": 4519,
+    "sha256": "522b5a5bc623ad8d7782e20b9857b5c110f143df9800d731361e9fe0f3eb1db0"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235614/events.jsonl.gz",
+    "bytes_originais": 5203869,
+    "sha256": "7eb3f80766117fdddfa95454e45a75ea0d988132ab1404f4b8428d7adab5219b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235614/leaderboard_final.json",
+    "bytes_originais": 33049,
+    "sha256": "ce384117759a8a2c086dd90b2c95b680868ecf7f6120d41010df4b9c1c70bfa6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235614/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261029_235614/players_latest.csv",
+    "bytes_originais": 4540,
+    "sha256": "21f0952941304d35349f1f9038aad51a4cbcbd5c64fbb29af667b7d388c3530b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000522/events.jsonl.gz",
+    "bytes_originais": 1407608,
+    "sha256": "5a82f173da3108e9752e8d94ac41159be4ababa7e2308c802f5235143847eb91"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000522/leaderboard_final.json",
+    "bytes_originais": 32882,
+    "sha256": "cf524c885b9de8838796a80425efa4a6589d4c918062eba7c7dd0f940240a225"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000522/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "beb668fb48de33daca3db40385f69f0f2ac593dff4987411b6519d37b407d1b5"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000522/players_latest.csv",
+    "bytes_originais": 4524,
+    "sha256": "d79bea319d0deae3c03e9d0a17da7b4e72fc87bc361fd1e0f957e0426c822ad1"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000753/events.jsonl.gz",
+    "bytes_originais": 44158892,
+    "sha256": "2374db8123fe061a0548443a343f4068bb281de98df19aef06b4ae0f9597f67f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000753/leaderboard_final.json",
+    "bytes_originais": 33295,
+    "sha256": "e9562eee0ce57ffc386376847cf759169d00ec70167c1c30923a3dc02b913fbb"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000753/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_000753/players_latest.csv",
+    "bytes_originais": 4593,
+    "sha256": "e902afb8eedcf53fcec87aac0d9d55083f08a57a741f6ae39b674ad7e6cd0574"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122741/events.jsonl.gz",
+    "bytes_originais": 518705,
+    "sha256": "9fa1d63303142a64bab434e72627bcd0b35e963aabe28d1b4e384a0010fd2ce7"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122741/leaderboard_final.json",
+    "bytes_originais": 33373,
+    "sha256": "b3b83f439b590b9e763834305818d79056d7c1535de959ec43b0b5468f0ece8b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122741/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122741/players_latest.csv",
+    "bytes_originais": 4533,
+    "sha256": "8f5c9cfcb86a086056cc16ec4aa6f3d5ad208d35e85d04d6a1b357106ff0495f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122945/events.jsonl.gz",
+    "bytes_originais": 1060501,
+    "sha256": "ef4267a22fe0ce8fc25a924b2fc105120fdf95f457eb6d6f5c6f52af207900c7"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122945/leaderboard_final.json",
+    "bytes_originais": 33402,
+    "sha256": "a2302ae770515cccc298d1e03c0582bc7f4cb74609b0251f644098e9770ed548"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122945/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_122945/players_latest.csv",
+    "bytes_originais": 4552,
+    "sha256": "181095e976e2b2d173deafdc0fe7a045ac33d27da4f97761021712ad33f84e7f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123217/events.jsonl.gz",
+    "bytes_originais": 1815633,
+    "sha256": "8b8f8299441fbb0423b2f4808d3a82eb92442c7d39087e3263b81e4c175b6b36"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123217/leaderboard_final.json",
+    "bytes_originais": 33287,
+    "sha256": "db02462c3f03452ce83bdfe6f4084ad29df374c37113ed3276d784321956edf4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123217/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123217/players_latest.csv",
+    "bytes_originais": 4558,
+    "sha256": "6afe6a50bbd647067cd599b0be3acfb9174096c770244cd9b6673ce824678128"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123621/events.jsonl.gz",
+    "bytes_originais": 882347,
+    "sha256": "5798e4c73da9f22656e9ffeac7e9152386cb6dcd8907368ef3f76a86db8beb6a"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123621/leaderboard_final.json",
+    "bytes_originais": 33596,
+    "sha256": "732ea36fd496dab2f34c087826367e27205a0ed229420ccf10ec583655661194"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123621/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123621/players_latest.csv",
+    "bytes_originais": 4550,
+    "sha256": "4b4793fc160aac56cbe85eb4187b159cfab135de1fded59bbafa407f710b3b46"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123819/events.jsonl.gz",
+    "bytes_originais": 1823989,
+    "sha256": "7c99d5ff1f6d3984d9c4a73daebfedec14f649e28df268be508e32bd8f68dd4f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123819/leaderboard_final.json",
+    "bytes_originais": 33404,
+    "sha256": "d725925f91bfcb3ba45a966c2bcd5fa7314c8330e2cae3cb35a89992da0d21b8"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123819/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_123819/players_latest.csv",
+    "bytes_originais": 4574,
+    "sha256": "c51067d893c069b1ad154dec4db0c98dca42999ad438e0ae35d74629ca3fbad6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_124446/events.jsonl.gz",
+    "bytes_originais": 1059436,
+    "sha256": "95423f78a69bb1ae9bb04c91e5fea934b29ac030a437d8e205c0f999fea14b68"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_124446/leaderboard_final.json",
+    "bytes_originais": 33660,
+    "sha256": "425fb8d1007a7795f6dc984061b292a4e1b3c4678f859d8cc0c800b21d3087f0"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_124446/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_124446/players_latest.csv",
+    "bytes_originais": 4546,
+    "sha256": "90a862ddb030584e5ce294b19674b1b34c75823b94fbf9c68a7f2763d2d7cf6e"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125227/events.jsonl.gz",
+    "bytes_originais": 1603035,
+    "sha256": "605ffa0b2b5ee301ad2bc4acc13ba77f253430019ef07a4dfbc20fb73b0e2efe"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125227/leaderboard_final.json",
+    "bytes_originais": 33952,
+    "sha256": "bce372c00f9a21ea93ef6d91f37bb52f6cea5dbe80af23ada37082c4165fecca"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125227/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125227/players_latest.csv",
+    "bytes_originais": 4571,
+    "sha256": "ef68e26828b59f746476b7984587f1d64407b37b8d711badc7d793a00c69ccb3"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125812/events.jsonl.gz",
+    "bytes_originais": 1739063,
+    "sha256": "5b2a4dcbc219cbb81f81d955411fad6fd4177d2dd5269003f724c64fb7412e86"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125812/leaderboard_final.json",
+    "bytes_originais": 33648,
+    "sha256": "9d916f61844bbddc21b6944aeb94b44e20d20c51d3b9f45b5c92835f4918102a"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125812/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_125812/players_latest.csv",
+    "bytes_originais": 4542,
+    "sha256": "6ff55e1f404b8079f763d739e62aebb4a413fc3a8b36d50633c853fa26574d96"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_130527/events.jsonl.gz",
+    "bytes_originais": 3667205,
+    "sha256": "1397d3a9abc19576c201adf62038b9414ce1d94dbbbc89b150725ddfa54d55a5"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_130527/leaderboard_final.json",
+    "bytes_originais": 33912,
+    "sha256": "10b5f3f8bbe896ab8d5eaeb4fa29f2657313953279a0b8f44a431f3e1877ef93"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_130527/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_130527/players_latest.csv",
+    "bytes_originais": 4554,
+    "sha256": "5008130714a073d2c4555a62dd4caffca50c4a2289e2d7e3dc429cc5e0c437ac"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_131447/events.jsonl.gz",
+    "bytes_originais": 4416622,
+    "sha256": "3c55ae979c49cb37303c3102f46266fde9f816d024a73f78f6708606bcc7e5d7"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_131447/leaderboard_final.json",
+    "bytes_originais": 34088,
+    "sha256": "e427a0599002782c5f6d607c73fc0559ef5f4d3fa859ec2aca05e9c9f1452d61"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_131447/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_131447/players_latest.csv",
+    "bytes_originais": 4622,
+    "sha256": "b953fe1f27c4d6dffdb1fbbb28f877b36f8abc7471bf7044de38450b96c856ba"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132256/leaderboard_final.json",
+    "bytes_originais": 34088,
+    "sha256": "e427a0599002782c5f6d607c73fc0559ef5f4d3fa859ec2aca05e9c9f1452d61"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132256/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132256/players_latest.csv",
+    "bytes_originais": 4622,
+    "sha256": "b953fe1f27c4d6dffdb1fbbb28f877b36f8abc7471bf7044de38450b96c856ba"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132347/events.jsonl.gz",
+    "bytes_originais": 8288346,
+    "sha256": "6a75fce6d42599229d29ec49ba692cec85b97f19dc7fae2f33d852cbe18b9b88"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132347/leaderboard_final.json",
+    "bytes_originais": 34755,
+    "sha256": "578cd7e46fecc5967ede80a2891da021af12980e92cedcf1ddc46be68e15e427"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132347/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_132347/players_latest.csv",
+    "bytes_originais": 4630,
+    "sha256": "51ae2660edc0cdc0cb97dc22acdb3981ad8c352785f83b206314a824749a2a82"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_134753/events.jsonl.gz",
+    "bytes_originais": 1247088,
+    "sha256": "b7a582e3b4ceac6f61100d8db277a1b6474284d7498d2a909680c286badbc703"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_134753/leaderboard_final.json",
+    "bytes_originais": 37991,
+    "sha256": "2161ae7e96b4eec1b394a312fed4e5ba600f74e704ece0b6357ebf0d19c58330"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_134753/metadata.json",
+    "bytes_originais": 3920,
+    "sha256": "04cec6c5332650453b92896c31d1f9be108bca90665c578790411dfb23339cf6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_134753/players_latest.csv",
+    "bytes_originais": 4607,
+    "sha256": "4ab4d861d2fe155f5c088f3186e4dc62ce2d21007156b7a656137850b6316c1d"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_135254/events.jsonl.gz",
+    "bytes_originais": 17484518,
+    "sha256": "3b8fafd32928d9ef5630b5092684c788ddb175473ac59cf7e57a394191e5985f"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_135254/leaderboard_final.json",
+    "bytes_originais": 38682,
+    "sha256": "cc895edbdfbbff3364b6304dfa7722ec60f0b8fb7c4e268a7c4de5c2d663e849"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_135254/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_135254/players_latest.csv",
+    "bytes_originais": 4638,
+    "sha256": "1960a818c3d0e8dc1e63f007b9dc501bfd18905b9648a1e73f4e66706370c259"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_151010/events.jsonl.gz",
+    "bytes_originais": 2118982,
+    "sha256": "1a7d74e48a3bfcd60f67e0e9eb68b272e19ec3f30b04beabcb46147681198108"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_151010/leaderboard_final.json",
+    "bytes_originais": 38770,
+    "sha256": "ad86c283639c6b81df07424b33250239975fb53465628a13a8b7db61d3fadf0e"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_151010/metadata.json",
+    "bytes_originais": 3921,
+    "sha256": "4dba6e63cce3d1e0ec350e366691df5247c804511d6a254c31f6e55c63a12eb6"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_151010/players_latest.csv",
+    "bytes_originais": 4587,
+    "sha256": "f9c4c5e1542746978e0d1d48731e3d323d6a749d583c156ed64b01fbff828561"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192321/events.jsonl.gz",
+    "bytes_originais": 11480,
+    "sha256": "b723448a4d1c9eb61db5e18c2e3bbd5f92ea860a36f08f7c99d3b29cabde5529"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192321/leaderboard_final.json",
+    "bytes_originais": 3513,
+    "sha256": "ba1638a65db3171b072ea3a0fca9cd17ac9b3f3411a60b969fac4ab84ad6dab1"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192321/metadata.json",
+    "bytes_originais": 4450,
+    "sha256": "538c53f8f8215421a57766f9b7901fe033cd1a2399753fbc2c877a07fa341d48"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192321/players_latest.csv",
+    "bytes_originais": 1741,
+    "sha256": "8bee534eed438c7ae0fd12f59cd6ec4ebebb6d12fb59754636454c882b764710"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192443/events.jsonl.gz",
+    "bytes_originais": 1865429,
+    "sha256": "9ef117cad09669ee0817bab005feee9e0a4d488fd59afdcc064adfbf8eb6b609"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192443/leaderboard_final.json",
+    "bytes_originais": 26300,
+    "sha256": "95e73e8e34aa36222f1e21d899cb6b3fcec1aa4f09e5dd6c73b47342273bb2ab"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192443/metadata.json",
+    "bytes_originais": 4450,
+    "sha256": "538c53f8f8215421a57766f9b7901fe033cd1a2399753fbc2c877a07fa341d48"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_192443/players_latest.csv",
+    "bytes_originais": 3441,
+    "sha256": "1e4519ab882774a4fdba47907f89bc1b86940213ed99e77035a42bda3631894c"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193102/events.jsonl.gz",
+    "bytes_originais": 1609685,
+    "sha256": "dac806c05150ab89ebebb9aef9d8f7631efa7f4effcd93a657715100782d9ca4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193102/leaderboard_final.json",
+    "bytes_originais": 26586,
+    "sha256": "9ece8533e254ae079cd6f00aba844d782857c4c31839d8c6f4a65cce9200a949"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193102/metadata.json",
+    "bytes_originais": 4450,
+    "sha256": "538c53f8f8215421a57766f9b7901fe033cd1a2399753fbc2c877a07fa341d48"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193102/players_latest.csv",
+    "bytes_originais": 3464,
+    "sha256": "759caec665b366f7676d40c6954986f0bfdb7907986a1b6f8a92aac63474b3a4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193518/events.jsonl.gz",
+    "bytes_originais": 6253868,
+    "sha256": "02b5e6f201fd8628b6cff5f2c44fcbb62ea0372f68764f44ab6aff6d6be2bb65"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193518/leaderboard_final.json",
+    "bytes_originais": 27156,
+    "sha256": "339ae4fad33dff336133fc887761911f65dd4af65f3f5fee537b2def14b10d6e"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193518/metadata.json",
+    "bytes_originais": 4450,
+    "sha256": "538c53f8f8215421a57766f9b7901fe033cd1a2399753fbc2c877a07fa341d48"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_193518/players_latest.csv",
+    "bytes_originais": 3516,
+    "sha256": "3665ab3861989a14dbbfd4faffe92553dcffa9fc36da6753f70416938fc0861e"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_195821/events.jsonl.gz",
+    "bytes_originais": 11470368,
+    "sha256": "2406dc05891a4e194e831beb96a95a57c8cb67742971630a0f988b70a21ff25b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_195821/metadata.json",
+    "bytes_originais": 4450,
+    "sha256": "1cd9a13d09b500549a0e41d99ea064383ea027f6cd4a62ce70d1e7a09640430a"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_195821/players_latest.csv",
+    "bytes_originais": 4290,
+    "sha256": "0d87dd07cfb108a3370a294583ad03bfb5a02929404eecc3e83843290122b8a5"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_222726/events.jsonl.gz",
+    "bytes_originais": 12334264,
+    "sha256": "3e70dbf0b3371140ca70cd79628e9e6ac23c5227e20154c7470fa9d4439efdae"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_222726/leaderboard_final.json",
+    "bytes_originais": 27669,
+    "sha256": "71df13e30d6c15a5da76bb4f4f68fa58ba9618f67677f14373d5df5fe5486216"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_222726/metadata.json",
+    "bytes_originais": 4450,
+    "sha256": "e844d11e3a4cbe363d471b95d7c078b6057839789567d76b334cd209d4fd047c"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_222726/players_latest.csv",
+    "bytes_originais": 3575,
+    "sha256": "6c498f5e70b012383ca10ed7ccc58beee8787a52da5c458b641eb814ad868ea7"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_224809/events.jsonl.gz",
+    "bytes_originais": 9561959,
+    "sha256": "29dd57a9b8bc24b3dc1c6ced6cad3d92e93626668f8e63f9cca3e2785c377e72"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_224809/leaderboard_final.json",
+    "bytes_originais": 28097,
+    "sha256": "8ef034cff6bdf8d6a8de483efaa6ab72c9bc27855b5ad0537737a2d18e4251e4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_224809/metadata.json",
+    "bytes_originais": 4458,
+    "sha256": "da556dde03cf7011830a7148aa8f571db27ee3d309252411d32683b3a0594990"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_224809/players_latest.csv",
+    "bytes_originais": 3681,
+    "sha256": "910b17314a55b0912de69acc813046ba5aaaa42ee8db5bd5d9c8cdb0136cbe07"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_231330/events.jsonl.gz",
+    "bytes_originais": 41884808,
+    "sha256": "8e4b8a8b9e15dbfd4daae6bf5828eb2448f65a1874c56ec4e61279e8b3e82705"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_231330/leaderboard_final.json",
+    "bytes_originais": 29194,
+    "sha256": "1d1b6fe4aa08d74933f25ab0351446004d838311276fbf0d43b8708f561f54da"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_231330/metadata.json",
+    "bytes_originais": 4550,
+    "sha256": "722e15ad3a6e2d8d6d5f2cecfa5c52e81fbb475ca93f766bfb4b8927e6c1b822"
+  },
+  {
+    "arquivo": "dados/rodadas/20261030_231330/players_latest.csv",
+    "bytes_originais": 3828,
+    "sha256": "19a26e7ed44c76b5f69d29a84db3416fcc31b885cc61610696a43d28ee5cf7cd"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_004201/events.jsonl.gz",
+    "bytes_originais": 4563598,
+    "sha256": "48902689ac4c4e18519101c6f1cf9de8eca9e199ffc77926fabe4d8b6c70fd98"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_004201/leaderboard_final.json",
+    "bytes_originais": 27636,
+    "sha256": "1031d1ddbb34722a02cda51fff592bd0c07c756cecf875ca292b8d3ad1394879"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_004201/metadata.json",
+    "bytes_originais": 4557,
+    "sha256": "099c786b33cad333edf824c3edcd6850b90f9d498361b195b5c306f8149c1b38"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_004201/players_latest.csv",
+    "bytes_originais": 3757,
+    "sha256": "0c7c8d4dd41159eddbf1573372f54b27669a30928cf77e42b5ae57f3ff22813b"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_005029/events.jsonl.gz",
+    "bytes_originais": 13654821,
+    "sha256": "45ed6c3a065fd465fba5b03989aaca6683e88912631b8e8ee91ada2b694f9638"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_005029/leaderboard_final.json",
+    "bytes_originais": 27016,
+    "sha256": "8cddd971b13b053c17b7a2d8414c96160b37561d5b0de5a53a463a21cbfcb5b0"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_005029/metadata.json",
+    "bytes_originais": 4557,
+    "sha256": "099c786b33cad333edf824c3edcd6850b90f9d498361b195b5c306f8149c1b38"
+  },
+  {
+    "arquivo": "dados/rodadas/20261031_005029/players_latest.csv",
+    "bytes_originais": 3758,
+    "sha256": "a934a2bc173c702ffacb306d07b8c467d0d618404ac9e3de32a11ae160289f82"
+  },
+  {
+    "arquivo": "dados/rodadas/20261102_211918/events.jsonl.gz",
+    "bytes_originais": 30962872,
+    "sha256": "ad8ce51194d72105583ac8341d52372fa2292749f6eb4035f2ead5986688616c"
+  },
+  {
+    "arquivo": "dados/rodadas/20261102_211918/metadata.json",
+    "bytes_originais": 4581,
+    "sha256": "30fb0f33449b15dc5a9559dc4ab5097cf4e3a6a47b652dc7b58662518e9aa4f5"
+  },
+  {
+    "arquivo": "dados/rodadas/20261102_211918/players_latest.csv",
+    "bytes_originais": 4121,
+    "sha256": "93dc6de6513822a6e1d39cb740e65ec470cbde53e9fc4cf977aafacbb6847fd2"
+  },
+  {
+    "arquivo": "dados/rodadas/20261102_223354/events.jsonl.gz",
+    "bytes_originais": 102160766,
+    "sha256": "8301e2b59977de6583a240c42235737308c130225fe79dbdb42f7045ebc34eb9"
+  },
+  {
+    "arquivo": "dados/rodadas/20261102_223354/metadata.json",
+    "bytes_originais": 4612,
+    "sha256": "7329e830fffd35164ebaeb6bd0815d0fd6fb81afb21f1ad878f2e8b04e8f7807"
+  },
+  {
+    "arquivo": "dados/rodadas/20261102_223354/players_latest.csv",
+    "bytes_originais": 4036,
+    "sha256": "0c6ccb7cf6d8934ede609e54f703cd6ad9e9a4d416ed83327ca93548445c43b8"
+  },
+  {
+    "arquivo": "dados/rodadas/20261103_115001/events.jsonl.gz",
+    "bytes_originais": 142388994,
+    "sha256": "139b5cfb6b3325ffd72cb064e40c0fc2e9aed4eef5a44e8840266a93b78061db"
+  },
+  {
+    "arquivo": "dados/rodadas/20261103_115001/metadata.json",
+    "bytes_originais": 4692,
+    "sha256": "d2b6b7b8c6485ea23d2daf6b1b09d10db22afc34d4b632804db8009c1f76ec94"
+  },
+  {
+    "arquivo": "dados/rodadas/20261103_115001/players_latest.csv",
+    "bytes_originais": 4287,
+    "sha256": "c680099004f3e6321d8e5f7078ed7f4534f924230572a7affec1db902ab7dedd"
+  },
+  {
+    "arquivo": "dados/rodadas/20261103_154520/events.jsonl.gz",
+    "bytes_originais": 136281173,
+    "sha256": "284c49f287086fbdb692f915ad856506f65b618bc206a5c530a407ef8a2003a4"
+  },
+  {
+    "arquivo": "dados/rodadas/20261103_154520/metadata.json",
+    "bytes_originais": 4692,
+    "sha256": "d2b6b7b8c6485ea23d2daf6b1b09d10db22afc34d4b632804db8009c1f76ec94"
+  },
+  {
+    "arquivo": "dados/rodadas/20261103_154520/players_latest.csv",
+    "bytes_originais": 4163,
+    "sha256": "f36587db830e580ade359364fdfd9fb261388417239493e96f0dc71053973efe"
+  }
+]

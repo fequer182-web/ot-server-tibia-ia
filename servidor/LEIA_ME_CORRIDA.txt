@@ -1,0 +1,9 @@
+CORRIDA CROME: 20 personagens internos, nenhum OTC.
+INICIAR_CORRIDA: continua por ate 60 minutos, sem zerar personagens.
+ACOMPANHAR_CORRIDA: abre ranking local.
+PARAR_CORRIDA: solicita salvar e encerrar apenas este laboratorio.
+Meta: nivel 4, marco nivel 3. XP original, sem bonus x3.
+O executavel deve usar somente o banco crome_bot_lab_r20_348495df8c.
+Os personagens comecaram iguais no templo; reinicios conservam HP, XP, inventario e memoria.
+A primeira validacao curta nao constitui vitoria da corrida. Resultados em RESULTADO_CORRIDA.md.
+Controlador nesta maquina: C:\Users\alex1\Documents\Codex\2026-10-26\referenced-chatgpt-conversation-this-is-an\work\internal_bot\race20

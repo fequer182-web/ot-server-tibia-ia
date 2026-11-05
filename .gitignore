@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+key.pem
+gemini_key.txt
+LOGIN_OBSERVADOR_PRIVADO.txt
+servidor/config.lua
+**/process.json
+**/STOP.flag
+**/RESET_LEVEL1.flag
+servidor/data/crome_race/tibinha_bridge/*
+!servidor/data/crome_race/tibinha_bridge/.keep
+**/memory/

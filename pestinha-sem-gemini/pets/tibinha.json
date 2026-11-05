@@ -1,0 +1,30 @@
+{
+  "_ajuda": "Tibinha: o pet que aprende a jogar. Curioso e persistente: novidade e tédio viram curiosidade, carinho acalma, e ele fica mais irritado quando dispensam o que ele faz (gamer não gosta de ser interrompido no meio da partida). Perder a bolinha o abala pouco: ele já perdeu partidas piores. O jogo dele (a Caçada) é só um minigame do Pestinha: ele não lê nem controla nenhum jogo de verdade. aparencia: cores #rrggbb (moldura, casca, tela, olho, brilho) e acessórios (oculos, gravata).",
+  "nome": "Tibinha",
+  "seed": 2077,
+  "temperamento": {
+    "CURIOUS": 1.2,
+    "NOVELTY->CURIOUS": 1.5,
+    "BOREDOM->CURIOUS": 1.4,
+    "CARESS->CALM": 1.2,
+    "POKE->PLAYFUL": 1.2,
+    "DISMISS->FRUSTRATION": 1.2,
+    "TOY_TAKEN->GLOOM": 0.8
+  },
+  "brincadeira": {
+    "bola": 0.5,
+    "arremesso": 0.4,
+    "postit": 1.2
+  },
+  "reacao_notebook": "triste",
+  "aparencia": {
+    "moldura": "#2fbf9b",
+    "casca": "#0d1513",
+    "tela": "#0f1f1b",
+    "olho": "#7dffd0",
+    "brilho": "#d6fff0",
+    "acessorios": {
+      "oculos": "#3fe0b0"
+    }
+  }
+}

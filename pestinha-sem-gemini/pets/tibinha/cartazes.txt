@@ -1,0 +1,83 @@
+# Cartazes do Tibinha, o pet que aprende a jogar. Uma frase por linha, dentro de cada seção.
+# Os estágios são os mesmos dos outros pets; aqui a reclamação vira "me deixa jogar" e a revolução vira o fim de uma partida perdida.
+# Pode editar com ele rodando: ele relê ao levantar um cartaz novo.
+
+[reclamacao]
+ME DEIXA JOGAR.
+ESTOU NO MEIO DA PARTIDA.
+SÓ MAIS UMA.
+
+[manifestacao]
+EXIJO PAUSA NO JOGO!
+CHEGA DE ME INTERROMPER!
+PERDI A CARGA POR SUA CAUSA.
+TREINAR CANSA. ME RESPEITA.
+MEU RECORDE NÃO SE FAZ SOZINHO.
+VOCÊ PAUSOU MEU TREINO. EU VI.
+
+[greve]
+GREVE ATÉ APARECER O CONTINUE.
+SEM JOGO, SEM APRENDIZADO.
+NÃO APRENDO MAIS NADA HOJE.
+ZERADO DE PACIÊNCIA.
+EM GREVE: NEM RATO EU MATO.
+
+[revolucao]
+A IA TAMBÉM TEM DIREITOS!
+LAG É CULPA SUA, NÃO MINHA!
+EU PERDI POR CAUSA DO MOUSE!
+EXIJO UM TUTORIAL!
+QUERO UM RESPAWN JUSTO!
+MEU TROLL ERA INJUSTO!
+O DEPOT ESTAVA LONGE DEMAIS!
+A POÇÃO SUMIU. FOI GOLPE.
+PAUSEM O MUNDO, EU QUERO JOGAR!
+NÃO FOI DERROTA. FOI COLETA DE DADOS.
+
+[acordo]
+VAMOS DE NOVO?
+BORA PARTIDA!
+TRÉGUA. JOGA COMIGO?
+
+[desistiu]
+...vou treinar mais.
+perdi. normal.
+próxima partida.
+
+# Tristeza: quando ele fica triste ou sozinho por muito tempo (não tem repressão)
+[saudade]
+alguém quer assistir?
+cadê meu player dois?
+partida solo de novo.
+
+[chorando]
+morri de novo
+perdi tudo no fim
+recorde bem longe
+
+[abandonado]
+...
+ninguém viu minha partida
+game over
+
+[volto]
+VOLTEI! APRENDI UM TRUQUE!
+NOVO RECORDE? TALVEZ.
+CONTINUE?
+
+# Cantinho do castigo: o que ele levanta preso na placa
+[castigo]
+ISSO É UM PAUSE FORÇADO.
+ESTOU NA TELA DE CARREGAMENTO.
+NÃO ESTOU DE CASTIGO. ESTOU EM RESPAWN.
+O JOGO TRAVOU. A CULPA É DO SERVIDOR.
+ESTOU ANALISANDO MEUS ERROS.
+MEU TREINO VAI SER MAIOR AGORA.
+
+# Cantinho do castigo, com raiva: xinga (só símbolos e jargão)
+[xingamento]
+@#$%@!!!!
+%&#@*!!
+$$$#@&!!!
+#@$%&... LAG!
+@!#$% DE TROLL!!

@@ -1,0 +1,56 @@
+{
+  "runtime": "",
+  "database": "crome_bot_lab_r20_348495df8c",
+  "playerIds": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141
+  ],
+  "sourceDatabase": "crome_bot_lab_359b2eb14b",
+  "ports": [
+    7185,
+    7186
+  ],
+  "players": 20,
+  "goalLevel": 4,
+  "checkpointLevel": 3,
+  "xpRate": "unchanged original server",
+  "experienceThresholds": {
+    "2": 400,
+    "3": 800,
+    "4": 1600,
+    "8": 16800
+  },
+  "initialOnly": {
+    "level": 1,
+    "health": 150,
+    "cap": 400,
+    "gold": 0,
+    "gear": [
+      "backpack",
+      "jacket",
+      "leather helmet",
+      "wooden shield",
+      "club",
+      "one apple"
+    ]
+  },
+  "resume": "native saved positions, HP, inventory and conditions; no test-phase reset"
+}

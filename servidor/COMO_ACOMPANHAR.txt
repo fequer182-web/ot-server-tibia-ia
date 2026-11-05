@@ -1,0 +1,23 @@
+LABORATORIO 100 - PRONTO PARA ACOMPANHAR
+
+1. Abra INICIAR_100.cmd. Se ja estiver rodando, use o painel.
+2. No OTC, conecte ao servidor local: 127.0.0.1, porta de login 7201, protocolo 772 (7.72). Porta do jogo: 7202.
+3. Conta, senha e personagem estao no arquivo LOGIN_OBSERVADOR_PRIVADO.txt desta pasta. Esse acesso GM existe somente neste laboratorio.
+4. Entre com Observador Crome. Ele nao participa do combate e entra invisivel.
+5. Use /goto Crome 001, /goto Crome 050 ou /goto Crome 100 para acompanhar.
+6. ACOMPANHAR_100.cmd abre o ranking. DADOS_100.csv tem a tabela por personagem.
+7. PARAR_100.cmd solicita salvar e encerrar. Aguarde o salvamento.
+
+Sao 100 Players reais do motor, sem precisar abrir 100 clientes OTC.
+Grupo A: 50 na politica atual. Grupo B: 50 com correcoes experimentais de defesa, loot e reivindicacao de recursos. As cores e o painel identificam os grupos.
+Meta: nivel 4, XP original. Os registros ficam em runs; o aprendizado persistente fica em data/crome_race/lab100_memory.
+Ao reiniciar, XP, HP, inventario e memoria continuam salvos. Nao ha cura nem restauracao de equipamento feita pelo controlador.
+O banco original e a corrida de 20 estao separados deste teste.
+Os testes anteriores reduziram mortes na candidata, mas nao confirmaram ganho sustentado de XP. Nao foi declarada vencedora.
+Nao compartilhe LOGIN_OBSERVADOR_PRIVADO.txt, config.lua, key.pem ou copias de banco.
+
+CONDICAO DE TESTE ATUAL: alimento infinito individual + regeneracao de VIDA x2.
+Cada bot recebeu uma maca marcada e reutilizavel. Ele precisa usa-la para ficar alimentado.
+Regeneracao do Rook: 2 HP a cada 6 segundos, fora da zona de protecao; nao e cura instantanea.
+XP, dano dos monstros e dados antigos foram preservados.
+A rodada e a memoria desta condicao estao separadas dos testes normais.

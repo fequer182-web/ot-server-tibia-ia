@@ -1,0 +1,55 @@
+AUTONOMIA V2 - ALTERACOES IMPLEMENTADAS
+
+1. Memoria persistente por personagem e mapa:
+   tentativas, motivos, espera para repetir, regioes visitadas, tempo, XP,
+   dano, gold adquirido, mortes e tempo sem progresso.
+   Foram importadas as posicoes exatas das mortes anteriores.
+
+2. Escolha de metas:
+   politica Q + utilidade da meta + rendimento/risco observado da regiao.
+   As metas no mesmo andar passam por verificacao de rota antes da escolha.
+   Referencias entre andares continuam marcadas como provisorias ate uso real.
+
+3. Compromisso e reconsideracao:
+   nao troca de meta a cada tick; reconsidera por perigo, falha ou 45 segundos
+   sem progresso util. Acertos no monstro contam como progresso de combate.
+   Regioes vazias nao provocam retorno automatico apos apenas 15 segundos.
+
+4. Recursos e exploracao:
+   pula arbustos conhecidos como vazios; se ve o recurso disponivel novamente,
+   libera nova tentativa. Considera outros pontos de comida e de caca.
+   Reduz repeticoes de pontos explorados e respeita espera nos respawns visitados.
+
+5. Interacoes:
+   mantem compras/equipamento e alavanca ja existentes.
+   Pode investigar bau de quest visivel e acessivel, sem inimigo visivel.
+   So confirma recompensa por mudanca observada no storage da quest.
+   Nao e um resolvedor generico de todas as quests com chave e varias etapas.
+
+6. Avaliacao:
+   painel inclui XP/min e percentual de tempo sem progresso da nova versao.
+   A contagem e separada do historico anterior, que permanece salvo.
+   Ha registro de metas recusadas antes de executar e versao do controlador.
+
+VALIDACAO
+Testes automatizados de persistencia, escolhas, isolamento de andares,
+rotas, transacoes, cooldown, risco regional e confirmacao de quest passaram.
+Rodada de 180 segundos: 20 ativos, 32 eventos de XP, zero novas mortes e zero
+BRAIN_ERROR/STARTUP_ERROR/SAVE_ERROR. Foram filtradas 255 metas.
+A investigacao de bau foi testada com ambiente controlado; ainda nao houve
+confirmacao de recompensa de quest nesta rodada real.
+Uma rodada curta nao demonstra aumento sustentado de XP nem elimina risco.
+Os 20 foram retomados para ate uma hora, preservando HP, XP, itens e memoria.
+
+Controles: INICIAR_CORRIDA.cmd, ACOMPANHAR_CORRIDA.cmd, PARAR_CORRIDA.cmd.
+O mapa e o banco originais nao foram usados para escrita.
+
+CORRECOES ADICIONAIS V2.1
+A retomada da V2 revelou duas mortes durante espera por recuperacao.
+A V2.1 acrescentou retirada local observada e reavaliacao da recuperacao
+em ate 15 segundos, alem de movimento diagonal normal no motor do servidor.
+O executavel foi recompilado; cooldowns, colisao, dano e XP permanecem nativos.
+Teste V2.1 de 120s: 24 passos diagonais observados, 11 retiradas locais confirmadas, 0 erros de execucao e 1 morte.
+A fuga nao esta completamente resolvida; houve morte para Rat nesta rodada.
+Os resultados sao curtos e sequenciais, com HP/equipamentos diferentes;
+nao constituem comparacao controlada nem prova de aumento sustentado de XP.
